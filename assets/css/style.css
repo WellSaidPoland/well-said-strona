@@ -1290,6 +1290,17 @@ body > main > * { flex-shrink: 0; }
 .rv-modal .rev__hint { display: none; }
 .rv-modal__x { position: fixed; top: 18px; right: 22px; width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(244,245,247,.5); background: rgba(12,20,40,.4); color: var(--paper); font-size: 26px; line-height: 1; cursor: pointer; z-index: 201; }
 body.rv-lock { overflow: hidden; }
+/* 1101-1399px: tez cztery karteczki w rzedzie; podglad wyrownany do lewej, zeby w waskich karteczkach nie bylo dziur miedzy slowami (pelna opinia po kliknieciu zostaje wyjustowana) */
+@media (min-width: 1101px) and (max-width: 1399px) {
+  .revs .wrap { max-width: none; padding-left: 32px; padding-right: 32px; }
+  .revs__list { max-width: none; gap: 36px 20px; }
+  .revs__list .rev { width: calc((100% - 60px) / 4); }
+  .revs__list .rev__sheet { padding: 58px 18px 26px; }
+  .revs__list .rev__q { left: 14px; top: 22px; font-size: 70px; }
+  .revs__list .rev blockquote { font-size: 16px; text-align: left; }
+  .revs__list .rev__name { font-size: 20px; }
+  .revs__list .rev__course { font-size: 9.5px; letter-spacing: .18em; }
+}
 /* od 1400px: cztery karteczki w rzedzie (szersza sekcja, mniejsze marginesy i czcionka, zeby tekst nie mial duzych przerw) */
 @media (min-width: 1400px) {
   .revs .wrap { max-width: 1600px; }
@@ -1300,8 +1311,8 @@ body.rv-lock { overflow: hidden; }
   .revs__list .rev blockquote { font-size: 17px; word-spacing: -0.04em; }
   .revs__list .rev__name { font-size: 21px; }
 }
-/* 1001-1260px: dwie kolumny, zeby tekst w karteczkach nie mial duzych przerw */
-@media (min-width: 1001px) and (max-width: 1260px) { .revs__list { max-width: 820px; } .revs__list .rev { width: calc((100% - 34px) / 2); } }
+/* 1001-1100px: dwie kolumny, zeby tekst w karteczkach nie mial duzych przerw */
+@media (min-width: 1001px) and (max-width: 1100px) { .revs__list { max-width: 820px; } .revs__list .rev { width: calc((100% - 34px) / 2); } }
 @media (max-width: 1000px) { .revs__list { max-width: 560px; } .revs__list .rev { width: 100%; } }
 @media (max-width: 860px) {
   .revs__list .rev blockquote { font-size: 17px; -webkit-line-clamp: 6; }
